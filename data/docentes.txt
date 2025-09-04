@@ -1,0 +1,8 @@
+[
+  {
+    "id": "113232",
+    "nombres": "Fernando ",
+    "apellidos": "Alonso",
+    "genero": "masculino"
+  }
+]

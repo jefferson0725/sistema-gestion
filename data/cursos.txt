@@ -1,0 +1,7 @@
+[
+  {
+    "codigo": "314",
+    "nombre": "Matematicas",
+    "observaciones": "Matesss"
+  }
+]
